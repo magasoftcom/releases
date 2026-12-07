@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <updates>
-  <product id="dbmanager" version="1.1.0" date="2026-12-07" url="https://raw.githubusercontent.com/magasoftcom/releases/main/dbmanager/MagaSoft-DbManager-Setup-1.1.0.exe" sha256="409b3b64c1bad6a93faef0535e48f4c3170f45bc34714c9975fc012e0bc0421b">
-    <notes>Search in Object Explorer, IntelliSense in the SQL editor, New Database, Table Designer, templates for views, procedures and functions, and automatic updates.</notes>
+  <product id="dbmanager" version="1.1.1" date="2026-12-07" url="https://raw.githubusercontent.com/magasoftcom/releases/main/dbmanager/MagaSoft-DbManager-Setup-1.1.1.exe" sha256="71c7d519d37321c8157074b633424089cc017f0fa532634ca6db6477eeb41251">
+    <notes>Tab titles are no longer cut off at 150% display scaling.</notes>
   </product>
 </updates>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <updates>
-  <product id="dbmanager" version="1.2.0" date="2026-12-08" url="https://raw.githubusercontent.com/magasoftcom/releases/main/dbmanager/MagaSoft-DbManager-Setup-1.2.0.exe" sha256="2890bd55161ee5a3ff48b87d4a50d8eb5c2338afebc81b6f29efcd1f10070b9d">
-    <notes>Export results to Excel (.xlsx): one sheet per result, with headers, filters and correct numbers and dates.</notes>
+  <product id="dbmanager" version="1.2.1" date="2026-12-08" url="https://raw.githubusercontent.com/magasoftcom/releases/main/dbmanager/MagaSoft-DbManager-Setup-1.2.1.exe" sha256="f034dda39b20034c33680548fe84e12663d517c4fc1d6f49c779cc4b6796cdc2">
+    <notes>Checks for updates every time it starts, and a stopped update download continues where it left off.</notes>
   </product>
 </updates>
